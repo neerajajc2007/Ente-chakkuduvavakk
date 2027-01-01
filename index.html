@@ -49,7 +49,31 @@ section{padding:90px 7vw;max-width:1100px;margin:auto}
 .time-message{max-width:650px;margin:25px auto}
 footer{text-align:center;padding:30px;color:#806494;font-size:.8rem}
 .music-control{position:fixed;right:16px;bottom:16px;z-index:20;border:1px solid #8156a0;background:#241035;color:#eee5f7;border-radius:999px;padding:11px 17px;box-shadow:0 8px 30px #0008}
-@media(max-width:650px){section{padding:70px 6vw}.timeline{grid-template-columns:1fr}.letter{font-size:1.15rem}}
+ .memory-story {
+  display: flex;
+  flex-direction: column;
+  gap: 65px;
+}
+
+.memory-item {
+  text-align: center;
+  padding: 20px;
+}
+
+.memory-item img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 20px;
+  border: 1px solid #75449a;
+  box-shadow: 0 0 30px #75449a55;
+}
+
+.memory-item p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  color: #d9c5e8;
+}
+@media(max-width:650px){section{padding:70px 6vw}.timeline{grid-template-columns:1fr}.letter{font-size:1.15rem}
 </style>
 </head>
 <body>
